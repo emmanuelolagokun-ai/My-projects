@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 style="display:inline;">Vault App</h1>
+  <nav style="float:right;">
+    <a href="index.html">Home</a>
+    <a href="form.html">Add Card</a>
+    <a href="vault.html">Vault</a>
+   
+  </nav>
+</header>
+
+
+
+<header>
+  <h1>Add Profile Card</h1>
+  <button class="toggle" onclick="toggleDarkMode()">🌙</button>
+</header>
+
+<div class="container">
+
+  <input type="text" id="name" placeholder="Full Name">
+  <input type="number" id="age" placeholder="Age">
+
+  <select id="gender">
+    <option value="">Select Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+  </select>
+
+  <input type="text" id="occupation" placeholder="Occupation">
+  <textarea id="bio" placeholder="Short Bio"></textarea>
+
+  <input type="text" id="tags" placeholder="Tags (comma separated)">
+
+  <button class="save-btn" onclick="saveCard()">Save</button>
+  <button class="discard-btn" onclick="discardCard()">Discard</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

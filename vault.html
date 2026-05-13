@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 style="display:inline;">Vault App</h1>
+  <nav style="float:right;">
+    <a href="index.html">Home</a>
+    <a href="form.html">Add Card</a>
+    <a href="vault.html">Vault</a>
+    
+  </nav>
+
+</header>
+<header>
+  <h1>Your Vault</h1>
+  <button class="toggle" onclick="toggleDarkMode()">🌙</button>
+</header>
+
+<div class="container">
+  <div id="vault" class="grid"></div>
+</div>
+
+<div class="container">
+  <button class="delete-btn" onclick="deleteSelected()">Delete Selected</button>
+  <button class="discard-btn" onclick="deleteAll()">Delete All</button>
+
+  <div id="vault" class="grid"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

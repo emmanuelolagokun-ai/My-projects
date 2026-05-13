@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vault App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <h1 style="display:inline;">Vault App</h1>
+  <nav style="float:right;">
+    <a href="index.html">Home</a>
+    <a href="form.html">Add Card</a>
+    <a href="vault.html">Vault</a>
+    <button class="toggle" onclick="toggleDarkMode()">🌙</button>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<div class="container">
+  <h2>Welcome to Your Vault</h2>
+  <p>
+    Store and manage up to 5 profile cards with structured information like name,
+    age, gender, and more. Edit, delete, and organize your data easily.
+  </p>
+
+  <a href="form.html">➕ Create New Card</a>
+  <a href="vault.html">📂 View Vault</a>
+</div>
+
+<!-- INFO SECTION -->
+<div class="container">
+  <h2>Features</h2>
+  <ul>
+    <li>Store up to 5 profile cards</li>
+    <li>Edit and delete anytime</li>
+    <li>Add tags for organization</li>
+    <li>Dark mode support</li>
+  </ul>
+</div>
+
+
+<div class="container">
+  <h2>Latest Profiles</h2>
+  <div id="homeFeed" class="grid"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
